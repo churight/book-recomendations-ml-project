@@ -2,19 +2,15 @@
 /recsys_data/
 __pycache__/
 
-# Ignore Python compiled files
 *.pyc
 *.pyo
 *.pyd
 
-# Ignore virtual environment
 venv/
 env/
 
-# Ignore OS generated files
 .DS_Store
 Thumbs.db
 
-# Ignore IDE/project files
 *.vscode/
 *.idea/

@@ -1,0 +1,9 @@
+fastapi
+pydantic
+uvicorn
+pandas
+
+numpy 
+lightgbm 
+scikit-learn 
+faiss-cpu joblib
